@@ -1,7 +1,7 @@
-fastapi==0.115.0
-uvicorn==0.30.6
-python-multipart==0.0.9
-librosa==0.10.2
-numpy==1.26.4
-scipy==1.13.1
-anthropic==0.34.2
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+librosa>=0.10.0
+numpy>=1.24.0
+scipy>=1.10.0
+anthropic>=0.30.0
